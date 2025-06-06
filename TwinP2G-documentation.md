@@ -1,5 +1,5 @@
 ## Architecture
-![image-16](https://github.com/user-attachments/assets/aaa5e806-0195-435e-bb7c-98c81823031b)
+![TwinP2G_architecture-Page-1](https://github.com/user-attachments/assets/e0abd0da-116a-472a-bcc6-955805235e3c)
 
 ## Data Uploading
 
@@ -61,7 +61,7 @@ Energy storage, or simply store, is where energy can be stored for future usage.
 
 ## Network Simulation and Optimization
 
-After the network has been configured, the optimal power flow is found for the given timeslots, via the Linopy in-built method of PyPSA library. The optimal power flow is the one that minimizes the total monetary costs of power generation while respecting that the network specifications, such as energy demand satisfaction in each timeslot of the simulation must be met. The monetary costs of the simulation, are defined as the sum of capital and operational costs of all network components, for every timeslot.
+After the network has been configured, the optimal power flow is determined for the given timeslots using the Linopy in-built method of the PyPSA library. The optimal power flow is the one that minimizes the total monetary costs of power generation while respecting that the network specifications, such as energy demand satisfaction in each timeslot of the simulation must be met. The monetary costs of the simulation, are defined as the sum of capital and operational costs of all network components, for every timeslot.
 
 ## PV system simulation 
 
